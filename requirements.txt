@@ -1,0 +1,13 @@
+# LAN Clipboard 依赖
+#
+# 运行时:
+#   cryptography>=41.0   — AES-256-GCM 加密（pip install cryptography）
+#
+# 构建 exe:
+#   pyinstaller          — 打包工具
+#   cryptography         — 同上
+#
+# 安装:
+#   pip install cryptography pyinstaller
+#   pyinstaller lan_clipboard.spec   （或双击 build.bat）
+cryptography>=41.0
